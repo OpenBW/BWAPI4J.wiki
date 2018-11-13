@@ -1,3 +1,4 @@
-Welcome to the BWAPI4J wiki!
+### Welcome to the BWAPI4J wiki!
 
-BWAPI4J Discord: https://discord.gg/QbMdnQJ
+### Useful Links:
+* BWAPI4J Discord: https://discord.gg/QbMdnQJ
